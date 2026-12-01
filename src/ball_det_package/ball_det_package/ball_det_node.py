@@ -120,7 +120,7 @@ class BallDetector(Node):
 def main(args=None):
     rclpy.init(args=args)
     bd = BallDetector()
-    cap = cv2.VideoCapture(0)
+    cap = cv2.VideoCapture(2)
 
     # Check if the camera opens successfully
     if not cap.isOpened():
